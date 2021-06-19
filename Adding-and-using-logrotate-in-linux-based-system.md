@@ -1,7 +1,7 @@
 Adding and using logrotate in linux based system :
 
 
-1. Create shell-script to push event:
+**1. Create shell-script to push event:**
  
 #cd <workspace>
 #vi pushEvent.sh
@@ -17,7 +17,7 @@ _done_
 
 #chmod 777 pushEvent.sh
 
-2. Create a logrotate conf
+**2. Create a logrotate conf**
 
 #vi /etc/logrotate.d/test.conf
 
@@ -33,7 +33,7 @@ _/home/ANT.AMAZON.COM/saikatc/test/access.log {_
     _notifempty_
 _}_
 
-3. Create Crontab to push data to log file and then invoke logrotate at regular interval
+**3. Create Crontab to push data to log file and then invoke logrotate at regular interval**
 
 #vi /etc/crontab
 
