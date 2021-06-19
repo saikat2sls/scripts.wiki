@@ -19,7 +19,7 @@ _done_
 
 2. Create a logrotate conf
 
-# vi /etc/logrotate.d/test.conf
+#vi /etc/logrotate.d/test.conf
 
 _/home/ANT.AMAZON.COM/saikatc/test/access.log {_
     _daily_
