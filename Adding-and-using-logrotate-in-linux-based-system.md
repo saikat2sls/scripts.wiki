@@ -42,5 +42,5 @@ _*/2 *     * * *   root  /home/ANT.AMAZON.COM/saikatc/test/push.sh_
 _*/15 *     * * *   root  /usr/sbin/logrotate -s /<workspace>/logrotate.status -v /etc/logrotate.d/test.conf_
 
 
-* need to pass the logrotate.status explicitly as we might run into permission issue if going with default logrotate status file.
+* need to pass the logrotate.status explicitly as we might run into permission issue if going with default logrotate status file(/etc/crontabs/root).
 * the logfile is not curtailed to the size mentioned in logrotate conf, it is just used as a criteria to logrotate to new file or not 
